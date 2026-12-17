@@ -2,7 +2,10 @@
 
 A 3-level arcade maze game built in MIT Scratch. Guide a bat through three maze stages, dodge patrolling dragons, and reach the hedgehog in each level to escape!
 
-🎮 **[Play the Game Live on Scratch](https://mit.edu)**
+🎮 **[Play the Game Live on Scratch]([https://mit.edu](https://scratch.mit.edu/projects/1452565504))**
+
+![Gameplay Screenshot](gameplay_screenshot.png)
+
 
 ---
 
